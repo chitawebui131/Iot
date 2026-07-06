@@ -2,4 +2,5 @@ setup {
 }
 
 loop {
+  print("Hi");
 }
